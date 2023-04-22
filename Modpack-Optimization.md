@@ -1,17 +1,13 @@
 using Lua, you can make your modpacks work with all the option toggles and other things available in Rhythm engine:
 
-
-hitsoundType = ClientPrefs.hitsoundType
-uiSkinFolder = PlayState.instance.uiSkinFolder
-noteSkin = ClientPrefs.noteSkin
-uiSkin = ClientPrefs.uiSkin
-
 Most important LUA vars for optimizing your mod for Rhythm Engine:
-customNoteSound = ClientPrefs.customNoteSound
-customSoundEvent = ClientPrefs.customSoundEvent
-customMechanicEvent = ClientPrefs.customMechanicEvent
-customStrumPlacement = ClientPrefs.customStrumPlacement
-customSongScripts = ClientPrefs.customSongScripts
+ | Lua shortcut | To property |
+| ----------------------------------------------------- | ------------------------------------------------------------ |
+ | customNoteSound | ClientPrefs.customNoteSound | 
+ | customSoundEvent | ClientPrefs.customSoundEvent | 
+ | customMechanicEvent | ClientPrefs.customMechanicEvent | 
+ | customStrumPlacement | ClientPrefs.customStrumPlacement | 
+ | customSongScripts | ClientPrefs.customSongScripts |
 
 You can put these inside your lua scripts, events or notes to make certain things only trigger when the corresponding toggle is enabled.
 
