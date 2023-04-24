@@ -17,7 +17,11 @@ It can be adjusted freely by either using the Customize UI menu in the game or m
 You should NEVER delete these two files as the game doesn't have a way to regenerate them _yet_
 
 ## In-game images
+### When entering the Customize UI menu from Options, it will look like this:
+![Menu](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Menu.png)
 
-![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Menu.png)
-![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Moving%20Item.png)
-![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
+### Moving an object will make a little text appear that follows the cursor, it shows the positioning value on the X and Y axis.
+![Moving an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Moving%20Item.png)
+
+### Rotating an object will make a little text appear that follows the cursor, it shows the positioning value on the X and Y axis.
+![Rotating an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
