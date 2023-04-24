@@ -12,13 +12,19 @@ There are two files:
 `default_positions.json` contains like the name suggests, the default positions of the UI objects. File is also set to READ-ONLY to avoid possible modifications. It's not a super good way of storing default values but it is performance efficient, so this is what will be used for now.
 
 `positions.json` is the one the game will always read from. 
-It can be adjusted freely by either using the Customize UI menu in the game or manually tweaking values inside the file.
+It can be adjusted freely by either using the `Customize UI` menu in the game or manually tweaking values inside the file.
 
 You should NEVER delete these two files as the game doesn't have a way to regenerate them _yet_
 
 # Future plans
+
+### Move Rating and Combo Number objects
+Reason for them not being in `Customize UI` menu and still being located inside the `Adjust Delay and Combo` menu is due to the way the sprites are loaded and shown in `PlayState` and other classes, they are tighly integrated with the notes themselves and will require some extra effort to move over to our position system. 
+
+That's why they're not movable using the Customize UI menu for the time being.
+
 ### Alpha and Resize objects
-Reason for this not being added yet is the fact that it will require modifying the actual Haxelib for FlxSprite, FlxBar, FlxObject & FlxText.
+Reason for this not being added yet is the fact that it will require modifying the actual Haxelib for `FlxSprite`, `FlxBar`, `FlxObject` & `FlxText`.
 
 ### Support HTML/Web build variants
 Support to temporarily store positions for HTML/Web versions of the engine.
