@@ -26,3 +26,14 @@ You should NEVER delete these two files as the game doesn't have a way to regene
 
 ### Rotating Object
 ![Rotating an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
+
+
+# Future plans
+* Alpha and Resize objects
+> _Reason for this not being added yet is the fact that it will require modifying the actual Haxelib for FlxSprite, FlxBar, FlxObject & FlxText._
+
+* Support HTML/Web build variants
+> _Support to temporarily store positions for HTML/Web versions of the engine._
+
+* Support Touchscreens
+> _Mainly because we will do Android builds and even iOS builds in the future_
