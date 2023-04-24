@@ -15,3 +15,9 @@ It can be adjusted freely by either using the Customize UI menu in the game or m
 
 
 You should NEVER delete these two files as the game doesn't have a way to regenerate them _yet_
+
+## In-game images
+
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Menu.png)
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Moving%20Item.png)
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
