@@ -14,19 +14,7 @@ There are two files:
 `positions.json` is the one the game will always read from. 
 It can be adjusted freely by either using the Customize UI menu in the game or manually tweaking values inside the file.
 
-
 You should NEVER delete these two files as the game doesn't have a way to regenerate them _yet_
-
-## Preview
-### Customize UI Menu
-![Menu](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Menu.png)
-
-### Moving Object
-![Moving an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Moving%20Item.png)
-
-### Rotating Object
-![Rotating an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
-
 
 # Future plans
 * Alpha and Resize objects
@@ -37,3 +25,14 @@ You should NEVER delete these two files as the game doesn't have a way to regene
 
 * Support Touchscreens
 > _Mainly because we will do Android builds and even iOS builds in the future_
+
+
+# Screenshots
+### Customize UI Menu
+![Menu](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Menu.png)
+
+### Moving Object
+![Moving an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Moving%20Item.png)
+
+### Rotating Object
+![Rotating an object](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/ModularUI%20Rotating%20Item.png)
