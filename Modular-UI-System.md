@@ -18,13 +18,18 @@ You should NEVER delete these two files as the game doesn't have a way to regene
 
 # Future plans
 ### Alpha and Resize objects
-_Reason for this not being added yet is the fact that it will require modifying the actual Haxelib for FlxSprite, FlxBar, FlxObject & FlxText._
+Reason for this not being added yet is the fact that it will require modifying the actual Haxelib for FlxSprite, FlxBar, FlxObject & FlxText.
 
 ### Support HTML/Web build variants
-_Support to temporarily store positions for HTML/Web versions of the engine._
+Support to temporarily store positions for HTML/Web versions of the engine.
 
 ### Support Touchscreens
-_Mainly because we will do Android builds and even iOS builds in the future_
+Mainly because we will do Android builds and even iOS builds in the future.
+
+### Proper Support for LUA and HScript
+For now you can change values using `getPropertyFromClass` and `setPropertyFromClass`.
+
+Using these you can call the class `ObjectPositionManager` to use the functions available inside to modify values specifically for your custom song scripts.
 
 # Screenshots
 ### Customize UI Menu
