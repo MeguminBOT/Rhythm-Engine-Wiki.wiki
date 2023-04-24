@@ -1,6 +1,8 @@
-# ModularUI
-### The ModularUI system is the first one ever made for FNF, atleast with this amount of freedom!
-### Players can freely rotate and move everything that's related to the UI for gameplay.
+# Introduction
+The ModularUI system is the first one ever made for FNF, atleast with this amount of freedom!
+
+## What does it do?
+Players can freely rotate and move everything that's related to the UI for gameplay.
 
 ## How it works:
 The game reads the position and angle values from a JSON file located inside "config" folder which can be found inside the clients base folder.
