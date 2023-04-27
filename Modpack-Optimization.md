@@ -1,5 +1,5 @@
 # Custom Noteskin and UI Skin
-## Introduction
+### Introduction
 If your mod uses a custom note skin and ui skin. You will need to make a couple of new folders inside `yourmodpack/images`.
 ### Standard Assets
 
@@ -23,11 +23,8 @@ Go check the assets/shared/images/noteskins/default/pixel if you don't get what 
 
 If you've done this correctly, then having the Default UI Skin and Note Skin set in options will load your custom skins on your modpacks songs.
 
-
-
-
 # Tweak your Lua Scripts
-## Introduction
+### Introduction
 Using Lua, you can make your modpacks work with all the option toggles and other things available in Rhythm engine:
 
 Most important LUA vars for optimizing your mod for Rhythm Engine:
@@ -80,6 +77,13 @@ function goodNoteHit(id, direction, noteType, isSustainNote)
     end
 end
 ````
+
+# Tweak your chart Events
+### Introduction
+There are some values that will differ from Psych Engine here as we don't define some things the same. 
+
+### Change Character Event
+Biggest difference here is the fact you cannot use `0,1,2` as your character value. You MUST use `Dad, BF, GF`. Otherwise your characters won't swap properly. This is case sensitive, so make sure you write it as shown here.
 
 
 
