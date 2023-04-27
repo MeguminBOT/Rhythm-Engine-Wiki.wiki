@@ -1,3 +1,21 @@
+# Custom Noteskin and UI Skin
+If your mod uses a custom note skin and ui skin. You will need to make a couple of new folders inside `yourmodpack/images`.
+
+Make the following folders so the path ends up being:
+
+`yourmodpack/images/noteskins/default/base`, in here you can put your image and xml file for `NOTE_assets` & `noteSplashes`.
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/re_noteskins.png)
+
+`yourmodpack/images/uiskins/default/base`, in here you put the images for the UI, make sure you make a recolored variant of the `Sick` sprite and name it `perfect`
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/re_uiskins.png)
+
+Same thing for pixel skins but instead of base, we use a folder called pixel:
+
+`yourmodpack/images/noteskins/default/pixel`, remove the -pixel suffix from your image/xml names.
+
+If you've done this correctly, then having the Default ui and note skin set in options will load your custom skins on your modpacks songs.
+
+# Lua
 using Lua, you can make your modpacks work with all the option toggles and other things available in Rhythm engine:
 
 Most important LUA vars for optimizing your mod for Rhythm Engine:
