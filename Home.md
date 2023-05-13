@@ -36,7 +36,6 @@ The current things we offer:
 | Toggle for disabling Custom Scripts Entirely** | Disables all scripts that aren't necessary for the chart to function normally |
 | MetaData System | Charts will now show always show Song Title, BPM, Scroll Speed and Note Amount(for each key and total) in freeplay menu. |
 | Extended MetaData | Also supports showing the following: Artist, Mod, Charter, has Custom Notes, has Custom Mechanics, is Remix and an extra info field for anything you want! |
-| Freeplay Categories | Will automatically sort modpacks into categories or allow users to make their own categories |
 | Options menu has been categorized better | Everything related to visuals and gameplay is now sorted into categories |
 | Quick Access Options in Freeplay | You can change most of the options inside the Freeplay menu without ever needing to enter another menu! |
 | More Gameplay Modifiers | Opponent Chart, Both Charts, Hidden Mode, Mirror Mode and more to come! |
@@ -56,8 +55,6 @@ There will be more gameplay modifiers, better versions of the current features, 
 The Modpack Download system will be barebones in the beginning, 
 
 only listing packs put together by the dev team (will include all the old "Fat-Ass Mod" packs and covers).
-
-There's text input field where you can put a direct link to a zip which then you can press a button to automatically download and install that zip in the meantime if you don't want to manually install the pack.
 
 ### Upgrades in the near future: 
 It's planned to support browsing through a database of user submitted modpacks, will probably be moderated with some kind of AI to read through Lua scripts to make sure it's fully taking advantage of our option toggles and such.
