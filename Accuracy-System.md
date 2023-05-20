@@ -1,0 +1,34 @@
+# Introduction
+Rhythm Engine comes with two accuracy systems. "Psych Engine" and "Etterna".
+
+We also have one additional judgement rating: **"Perfect Sick"**, this is the same as a regular **"Sick"** but it awards more points.
+
+Basically **"Perfect Sick"** is equal to **_"Marvelous"_** from **_StepMania/Etterna_** or **_"Rainbow 300"_** from **_osu!_**
+
+## Psych Engine:
+The Psych Engine accuracy system is linear and simple, which basically means that the amount of accuracy you lose on judgement ratings below "sick" is always the same.
+
+This system works well for casual players, but it's not a very accurate way to measure their actual skill.
+
+Values for this are the following:
+| Judgement | Score Value | Accuracy Value | Timing Window
+| --------- | --------- | --------- | --------- |
+| Perfect Sick | 350 | 100% | 0-22 MS
+| Sick | 300 | 100% | 23-45 MS
+| Good | 200 | 70% | 46-90 MS
+| Bad | 100 | 40% | 91-135 MS
+| Shit | 50 | 20% | 136-166 MS
+
+
+
+## Etterna:
+The Etterna accuracy system is dynamic and is powered by the "Wife3" system.
+
+
+Wife3 scoring system aims to provide a more accurate evaluation of a player's performance by considering both timing accuracy and consistency.
+
+It rewards players who maintain a steady timing and penalizes those who have erratic or inconsistent inputs. 
+
+
+
+
