@@ -25,10 +25,35 @@ The Etterna accuracy system is dynamic and is powered by the "Wife3" system.
 
 _This is the same as "Complex Accuracy" in Kade Engine. In-fact we ported the code from Kade Engine even and then tweaked values to latest changes to wife3._
 
+And we added an additional option that tweaks how complex the calculations of the Wife3 system should be.
+
 Wife3 scoring system aims to provide a more accurate evaluation of a player's performance by considering both timing accuracy and consistency.
 
-It rewards players who maintain a steady timing and penalizes those who have erratic or inconsistent inputs. 
+It rewards players who maintain a steady timing and penalizes those who have erratic or inconsistent inputs.
 
+## Accuracy Complexity Level Option
+This works only when the accuracy system is set to "Etterna".
+
+By default we've set the complexity level to "Normal". 
+
+This option can be changed to High if you want the most accurate accuracy calculations.
+
+### Normal
+Normal is essentially a mix between Psych Engine's linear values and Etterna's complex values.
+
+The linear value is applied to "Perfect Sick" and "Sick" judgements.
+
+This means any hits between 0-45ms is worth full points no matter what.
+
+While the rest of the 
+
+### High
+High is fully fledged Wife3 accuracy calculations. 
+
+Simply hitting "Perfect Sick" isn't enough to get the full accuracy value. 
+
+Here full points are awarded when hit between 0-5ms
+ 
 
 
 
