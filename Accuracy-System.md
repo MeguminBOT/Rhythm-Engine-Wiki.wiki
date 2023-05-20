@@ -39,20 +39,24 @@ By default we've set the complexity level to "Normal".
 This option can be changed to High if you want the most accurate accuracy calculations.
 
 ### Normal
-Normal is essentially a mix between Psych Engine's linear values and Etterna's complex values.
+Normal is essentially a mix between Psych Engine's and Etterna's modes.
 
-The linear value is applied to "Perfect Sick" and "Sick" judgements.
+We've applied a linear value to **"Perfect Sick"** and **"Sick"** judgements.
 
-This means any hits between 0-45ms is worth full points no matter what.
+This means any hits between **0-45ms** is worth _**"100%"**_ no matter what.
 
-While the rest of the 
+While the rest of the judgement ratings are using standard Wife3 values.
 
 ### High
-High is fully fledged Wife3 accuracy calculations. 
+High is fully fledged Wife3 accuracy calculations.
 
-Simply hitting "Perfect Sick" isn't enough to get the full accuracy value. 
+Simply hitting **"Perfect Sick"** isn't enough to get the full accuracy value.
 
-Here full points are awarded when hit between 0-5ms
+Here full points are awarded when hit between **0-5ms**. 
+
+This would mean that 6ms is worth somewhere around _**"99.976%"**_ out of _**"100%"**_.
+Check out this [Google Docs Spreadsheet](https://docs.google.com/spreadsheets/d/1syi5aN6sTiDA2Bs_lzZjsLQ1yCEhxl5EnAd6EsD6cF4/edit#gid=625651935) for more in-depth information.
+
  
 
 
