@@ -5,7 +5,7 @@ We also have one additional judgement rating: **"Perfect Sick"**, this is the sa
 
 Basically **"Perfect Sick"** is equal to **_"Marvelous"_** from **_StepMania/Etterna_** or **_"Rainbow 300"_** from **_osu!_**
 
-## Psych Engine:
+## Psych Engine
 The Psych Engine accuracy system is linear and simple, which basically means that the amount of accuracy you lose on judgement ratings below "sick" is always the same.
 
 This system works well for casual players, but it's not a very accurate way to measure their actual skill.
@@ -20,10 +20,10 @@ Values for this are the following:
 | Shit | 50 | 20% | 136-166 MS
 
 
-
-## Etterna:
+## Etterna
 The Etterna accuracy system is dynamic and is powered by the "Wife3" system.
 
+_This is the same as "Complex Accuracy" in Kade Engine. In-fact we ported the code from Kade Engine even and then tweaked values to latest changes to wife3._
 
 Wife3 scoring system aims to provide a more accurate evaluation of a player's performance by considering both timing accuracy and consistency.
 
