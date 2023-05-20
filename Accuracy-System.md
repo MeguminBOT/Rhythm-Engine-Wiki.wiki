@@ -5,6 +5,8 @@ We also have one additional judgement rating: **"Perfect Sick"**, this is the sa
 
 Basically **"Perfect Sick"** is equal to **_"Marvelous"_** from **_StepMania/Etterna_** or **_"Rainbow 300"_** from **_osu!_**
 
+![](https://github.com/MeguminBOT/Rhythm-Engine-Wiki/blob/main/rhythmWiki/Accuracy%20System%20Options.png)
+
 ## Psych Engine
 The Psych Engine accuracy system is linear and simple, which basically means that the amount of accuracy you lose on judgement ratings below "sick" is always the same.
 
