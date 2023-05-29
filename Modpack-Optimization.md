@@ -83,7 +83,7 @@ end
 There are some values that will differ from Psych Engine here as we don't define some things the same. 
 
 ### Change Character Event
-Biggest difference here is the fact you cannot use `0,1,2` as your character value. You MUST use `Dad, BF, GF`. Otherwise your characters won't swap properly. This is case sensitive, so make sure you write it as shown here.
+Biggest difference here is the fact the values 0,1,2 seems to be buggy, instead use `Dad, BF, GF`. This is case sensitive, so make sure you write it as shown here.
 
 
 
