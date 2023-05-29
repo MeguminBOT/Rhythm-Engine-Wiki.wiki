@@ -35,6 +35,10 @@ Most important LUA vars for optimizing your mod for Rhythm Engine:
  | customMechanicEvent | ClientPrefs.customMechanicEvent | 
  | customStrumPlacement | ClientPrefs.customStrumPlacement | 
  | customSongScripts | ClientPrefs.customSongScripts |
+ | hideIcons | ClientPrefs.hideIcons |
+ | doubleChart | Playstate.doubleChart |
+ | doubleChartType | PlayState.doubleChartType |
+ | opponentChart | PlayState.opponentChart |
 
 You can put these inside your lua scripts, events or notes to make certain things only trigger when the corresponding toggle is enabled.
 
