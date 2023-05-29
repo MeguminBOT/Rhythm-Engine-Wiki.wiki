@@ -7,12 +7,14 @@ Rhythm Engine is currently more of an extension of Psych Engine, the goal is to 
 
 It's not intended to replace Psych Engine in any way or form and is more done as a hobby project of mine, while simply adding things that **I** as a rhythm game player with over a decade of experience think are a necessecity or must have.
 
-If you want to use Rhythm Engine as your choice of engine for your modpacks, then feel free to!
+It's not intended to be used for your hardcoded mods either.
 
 There's also a lot of changes being done to Psych that I really don't like, which is why I am now scrapping "The FatAss Mod" and rebranding it as Rhythm Engine to further support all kinds of mods instead of just our own re-charts.
 
 We will always make sure to have a small text in the left corner of the main menu stating which Psych Engine version the client is based on.
 Since credits should still be given where it should!
+
+If you want to use Rhythm Engine as your choice of engine for your modpacks, then feel free to!
 
 ## Better performance
 We compile the client with Clang instead of MSVC, this has shown a small performance upgrade.
