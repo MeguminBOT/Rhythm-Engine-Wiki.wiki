@@ -84,3 +84,8 @@ Notes then are separated into individual sprites and adding animation support th
 Will of course support spritesheets too. 
 Skins will have a config file where you can set which system the skin type uses.
 
+# Where's the source code?
+The source code will be released on a "previous version" basis, so when the first version of Rhythm Engine releases, you'll have to wait until the next version is released, then the first version of the source will be public.
+
+Note that some parts of the code will not be open source.
+
