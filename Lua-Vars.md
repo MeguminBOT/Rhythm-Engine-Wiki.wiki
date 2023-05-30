@@ -33,8 +33,10 @@ Additional Notes column contains some use cases for the shortcut. All shortcuts 
 | mirrorMode | PlayState.mirrorMode | Can be used to do something specific when "Mirror Mode" is enabled
 | uiSkinFolder | PlayState.instance.uiSkinFolder | Loads a specific folder for the UI skin, will cause crash if not used properly or assets are missing
 
-## Pointless shortcuts.
-Here's stuff you should modify with setProperty basically, but we provide direct access in case you're a genius.
+## Unnecessary shortcuts
+Here's stuff you should modify with setProperty basically. 
+
+But we provide direct access in case you're a genius or something, not sure how you can use this so that's why I call them "unnecessary".
  | Lua shortcut | To property | Additional Notes |
 | ----------------------------------------------------- | --------------------------------|---------------------------- |
 | bulletNoteHit | PlayState.instance.bulletNoteHit | Direct access to the Bullet Note Sound |
