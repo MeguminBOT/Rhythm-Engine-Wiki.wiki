@@ -22,7 +22,7 @@ Additional Notes column contains some use cases for the shortcut. All shortcuts 
 | customStrumPlacement | ClientPrefs.customStrumPlacement | Use this with an "if statement" so the player can choose wheter they want your song to change position of strums |
 | customSongScripts | ClientPrefs.customSongScripts | Use this so player can choose if they want scripts to run |
 
-## PlayState
+## PlayState shortcuts
  | Lua shortcut | To property | Additional Notes |
 | ----------------------------------------------------- | --------------------------------|---------------------------- |
 | doubleChart | PlayState.doubleChart | Most commonly gonna be used to make your custom scripts compatible with "Play Both Charts" gameplay modifier. Use this with an "if statement"  when your song modifies the strumline. Typically you want to write "if not doubleChart then" or "if not (doubleChart or middleScroll) then", the latter makes sure middleScroll is supported as well
@@ -32,6 +32,11 @@ Additional Notes column contains some use cases for the shortcut. All shortcuts 
 | hiddenMode | PlayState.hiddenMode | Can be used to do something specific when "Hidden Mode" is enabled
 | mirrorMode | PlayState.mirrorMode | Can be used to do something specific when "Mirror Mode" is enabled
 | uiSkinFolder | PlayState.instance.uiSkinFolder | Loads a specific folder for the UI skin, will cause crash if not used properly or assets are missing
+
+## Pointless shortcuts.
+Here's stuff you should modify with setProperty basically, but we provide direct access in case you're a genius.
+ | Lua shortcut | To property | Additional Notes |
+| ----------------------------------------------------- | --------------------------------|---------------------------- |
 | bulletNoteHit | PlayState.instance.bulletNoteHit | Direct access to the Bullet Note Sound |
 | judgeCounterTxt | PlayState.instance.judgeCounterTxt | Direct access to the Judgement Counter Text |
 | hiddenPlayfield | PlayState.instance.hiddenPlayfield | Direct access to the Hidden Playfield Sprite |
