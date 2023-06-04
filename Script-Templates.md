@@ -11,13 +11,6 @@ This code does the following:
 * Fixes "Lane Underlay" to be shown on the correct side.
 
 ````lua
-function onCreate()	
-	-- Kill the script the player has disabled custom song scripts.
-	if not customSongScripts then
-		return
-		close(true)
-	end
-
 function onCreatePost()
 	-- Fix Underlay to work properly when playing on the left side.
 	if customStrumPlacement and underlay >= 0.1 and not (middlescroll or doubleChart) then
