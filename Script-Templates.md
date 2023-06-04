@@ -97,7 +97,7 @@ This code does the following:
 * Fully toggleable.
 * Adds an animated icon.
 * Fixes to work with "Static HUD".
-* Fixes "Lane Underlay" to be shown on the correct side.
+
 ````Lua
 function onCreate()
 	-- Create animated icon sprite for opponent.
@@ -113,6 +113,7 @@ function onCreate()
 		else
 			setObjectCamera('AnimatedIcon', 'camHUD')
 		end
+		playAnim('AnimatedIcon', 'anim', true); -- If animation doesn't play, then try moving this to onCreatePost or onUpdate instead.
 	end
 end
 
