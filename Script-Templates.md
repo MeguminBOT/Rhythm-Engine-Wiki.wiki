@@ -1,6 +1,8 @@
 # Introduction
 Here we're listing some code that we have used for various mods to make it work with our various toggles and options.
 
+Will only be listing template scripts that would work universally between songs.
+
 ## Player on the left side
 This code does the following:
 * Fully toggleable.
