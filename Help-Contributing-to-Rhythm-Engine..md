@@ -1,7 +1,7 @@
 # Contribute or Join the team
 If you're interested in contributing or joining the dev team for Rhythm Engine.
 
-Contact `Lulu#0088` on Discord by writing a message.
+Contact @`autisticlulu` on Discord by writing a message.
 
 When contacting me, make sure to use **proper english** _(as well as you can!)_ and NOT use **slang** or **shortened words**, this to me indicates your **maturity** and **determination** for the project
 
